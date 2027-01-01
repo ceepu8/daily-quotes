@@ -1,3 +1,3 @@
 # daily-quotes
 [![Daily quotes](https://github.com/ceepu8/daily-quotes/actions/workflows/daily-quote.yml/badge.svg)](https://github.com/ceepu8/daily-quotes/actions/workflows/daily-quote.yml)<br/>
-December 31, 2026 at 09:57 PM: "I Think It'S Nice For Women To Try To Be Sexy For Their Man." - Salma Hayek
+January 01, 2027 at 07:52 AM: "I died as a mineral and became a plant, I died as a plant and rose to animal, I died as an animal and I was Man. Why should I fear? When was I less by dying?" - Rumi
